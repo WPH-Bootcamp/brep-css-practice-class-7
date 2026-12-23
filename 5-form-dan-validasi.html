@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Materi 5 - Form dan Validasi</title>
+  </head>
+  <body>
+    <form id="form" novalidate>
+      <label for="judul">Nama Tugas</label>
+      <input
+        type="text"
+        id="judul"
+        name="judul"
+        required
+        aria-describedby="error"
+      />
+      <p id="error" aria-live="polite"></p>
+      <button type="submit">Tambah</button>
+    </form>
+
+    <p id="hasil"></p>
+
+    <script src="./5-form-dan-validasi.js"></script>
+  </body>
+</html>
